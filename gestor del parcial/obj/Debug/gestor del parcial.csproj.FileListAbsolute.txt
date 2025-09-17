@@ -1,0 +1,11 @@
+C:\Users\veres\source\repos\gestor del parcial\bin\Debug\gestor del parcial.exe.config
+C:\Users\veres\source\repos\gestor del parcial\bin\Debug\gestor del parcial.exe
+C:\Users\veres\source\repos\gestor del parcial\bin\Debug\gestor del parcial.pdb
+C:\Users\veres\source\repos\gestor del parcial\obj\Debug\gestor del parcial.csproj.AssemblyReference.cache
+C:\Users\veres\source\repos\gestor del parcial\obj\Debug\gestor_del_parcial.Properties.Resources.resources
+C:\Users\veres\source\repos\gestor del parcial\obj\Debug\gestor del parcial.csproj.GenerateResource.cache
+C:\Users\veres\source\repos\gestor del parcial\obj\Debug\gestor del parcial.csproj.CoreCompileInputs.cache
+C:\Users\veres\source\repos\gestor del parcial\obj\Debug\gestor del parcial.exe
+C:\Users\veres\source\repos\gestor del parcial\obj\Debug\gestor del parcial.pdb
+C:\Users\veres\source\repos\gestor del parcial\obj\Debug\gestor del parcial.exe.config
+C:\Users\veres\source\repos\gestor del parcial\obj\Debug\GestorEstudiantes.Form1.resources
